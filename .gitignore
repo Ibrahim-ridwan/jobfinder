@@ -1,4 +1,21 @@
+# VS Code settings
+.vscode/
+
 # Environment variables
+.env
+.env.*
+
+# Dependencies
+node_modules/
+
+# Private credentials
+serviceAccountKey.json
+*-service-account*.json
+*.pem
+*.key
+
+# System files
+.DS_Store# Environment variables
 .env
 .env.*
 
