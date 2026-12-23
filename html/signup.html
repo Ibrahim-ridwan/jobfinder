@@ -11,105 +11,80 @@
 
 <body>
 
-   
-<main class="auth-page">
+    <main class="auth-page">
 
-    <div class="auth-container">
+        <div class="auth-container">
 
-        <div class="auth-heading">
-            <h1>Create your account</h1>
-            <p>Join us and take the next step in your career.</p>
-        </div>
-
-        <form id="signup-form">
-
-            <div class="form-group">
-                <label for="signup-name">Full Name</label>
-                <input
-                    type="text"
-                    id="signup-name"
-                    placeholder="Enter your full name"
-                    required
-                >
+            <div class="auth-heading">
+                <h1>Create your account</h1>
+                <p>Join us and take the next step in your career.</p>
             </div>
 
-            <div class="form-group">
-                <label for="signup-email">Email Address</label>
-                <input
-                    type="email"
-                    id="signup-email"
-                    placeholder="Enter your email address"
-                    required
-                >
-            </div>
+            <form id="signup-form">
 
-            <div class="form-group">
-                <label for="signup-password">Password</label>
-                <input
-                    type="password"
-                    id="signup-password"
-                    placeholder="Create a password"
-                    required
-                >
-            </div>
+                <div class="form-group">
+                    <label for="signup-name">Full Name</label>
+                    <input type="text" id="signup-name" placeholder="Enter your full name" required>
+                </div>
 
-            <div class="account-selection">
+                <div class="form-group">
+                    <label for="signup-email">Email Address</label>
+                    <input type="email" id="signup-email" placeholder="Enter your email address" required>
+                </div>
 
-                <h3>Choose your account type</h3>
+                <div class="form-group">
+                    <label for="signup-password">Password</label>
+                    <input type="password" id="signup-password" placeholder="Create a password" required>
+                </div>
 
-                <div class="account-options">
+                <div class="account-selection">
 
-                    <label class="account-card">
-                        <input
-                            type="radio"
-                            name="role"
-                            value="applicant"
-                            required
-                        >
+                    <h3>Choose your account type</h3>
 
-                        <div class="account-card-content">
-                            <h3>👤 Applicant</h3>
-                            <p>Find jobs, save opportunities and submit applications.</p>
-                        </div>
-                    </label>
+                    <div class="account-options">
 
-                    <label class="account-card">
-                        <input
-                            type="radio"
-                            name="role"
-                            value="employer"
-                        >
+                        <label class="account-card">
+                            <input type="radio" name="role" value="applicant" required>
 
-                        <div class="account-card-content">
-                            <h3>🏢 Employer</h3>
-                            <p>Recruit people and publish job vacancies.</p>
-                        </div>
-                    </label>
+                            <div class="account-card-content">
+                                <h3>👤 Applicant</h3>
+                                <p>Find jobs, save opportunities and submit applications.</p>
+                            </div>
+                        </label>
+
+                        <label class="account-card">
+                            <input type="radio" name="role" value="employer">
+
+                            <div class="account-card-content">
+                                <h3>🏢 Employer</h3>
+                                <p>Recruit people and publish job vacancies.</p>
+                            </div>
+                        </label>
+
+                    </div>
 
                 </div>
 
-            </div>
+                <button type="submit" class="auth-submit-btn">
+                    Create Account
+                </button>
 
-            <button type="submit" class="auth-submit-btn">
-                Create Account
-            </button>
+            </form>
 
-        </form>
+            <p id="auth-message"></p>
 
-        <p id="auth-message"></p>
+            <p class="auth-switch">
+                Already have an account?
+                <a href="/html/login.html">Login</a>
+            </p>
 
-        <p class="auth-switch">
-            Already have an account?
-            <a href="/html/login.html">Login</a>
-        </p>
+            <a href="../index.html" class="back-home">
+                ← Back to Home
+            </a>
 
-        <a href="/html/index.html" class="back-home">
-            ← Back to Home
-        </a>
+        </div>
 
-    </div>
-
-</main>
+    </main>
 
 
     <script type="module" src="/js/auth.js"></script>

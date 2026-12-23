@@ -323,7 +323,7 @@ onAuthStateChanged(auth, async function (user) {
 
         navbar.innerHTML = `
             <li class="nav-item">
-                <a class="nav-link active" href="index.html">Home</a>
+                <a class="nav-link active" href="../index.html">Home</a>
             </li>
 
             <li class="nav-item">
@@ -343,7 +343,7 @@ onAuthStateChanged(auth, async function (user) {
 
         navbar.innerHTML = `
             <li class="nav-item">
-                <a class="nav-link active" href="index.html">Home</a>
+                <a class="nav-link active" href="../index.html">Home</a>
             </li>
 
             <li class="nav-item">
@@ -365,7 +365,7 @@ onAuthStateChanged(auth, async function (user) {
     if (logoutBtn) {
         logoutBtn.addEventListener("click", async function () {
             await signOut(auth);
-            window.location.href = "index.html";
+            window.location.href = "../index.html";
         });
     }
 });
