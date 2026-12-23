@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account Pending Approval</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="icon" href="/images/icon.png">
+</head>
+
+<body data-required-role="employer" data-required-status="pending">
+
+    
+<main class="pending-page">
+
+    <nav class="main-navbar">
+        <a href="/html/index.html" class="nav-brand">
+            <img src="/images/logo.png" alt="Company Logo">
+        </a>
+
+        <div class="nav-links">
+            <button id="logout-btn">Logout</button>
+        </div>
+    </nav>
+
+    <section class="pending-container">
+
+        <div class="pending-icon">
+            !
+        </div>
+
+        <span class="pending-status">Verification Pending</span>
+
+        <h1>Your Account Is Awaiting Verification</h1>
+
+        <p>
+            Thank you for registering as an employer.
+            Your account is currently awaiting verification
+            and approval by our administrator.
+        </p>
+
+        <p>
+            You can still access your employer dashboard,
+            post job vacancies and manage applications while
+            your account is being reviewed.
+        </p>
+
+        <div class="pending-notice">
+            <h3>Please Note</h3>
+            <p>
+                Your account will be marked as verified once
+                the administrator approves it. Until then,
+                your profile will display an unverified status.
+            </p>
+        </div>
+
+        <a href="/html/employer-dashboard.html" class="dashboard-btn">
+            Continue to Dashboard →
+        </a>
+
+    </section>
+
+</main>
+
+
+    <script type="module" src="/js/dashboard.js"></script>
+</body>
+
+</html>

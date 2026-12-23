@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saved Jobs | Mini Job Board</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="icon" href="/images/icon.png">
+</head>
+
+<body data-required-role="applicant" data-required-status="active">
+    <header>
+        <nav class="main-navbar">
+            <a href="index.html" class="nav-brand">
+                <img src="/images/logo.png" alt="Mini Job Board">
+            </a>
+
+            <div class="nav-links">
+                <a href="applicant-dashboard.html">Dashboard</a>
+                <a href="save-job.html" class="active">Saved Jobs</a>
+                <a href="my-application.html">My Applications</a>
+                <button id="logout-btn">Logout</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="saved-jobs-page">
+
+        <section class="saved-jobs-header">
+            <h1>Saved Jobs</h1>
+            <p>Keep track of opportunities you've saved for later.</p>
+        </section>
+
+        <section class="saved-jobs-content">
+            <div id="saved-jobs-container">
+                <p>Loading saved jobs...</p>
+            </div>
+        </section>
+
+    </main>
+
+    <script type="module" src="/js/dashboard.js"></script>
+    <script type="module" src="/js/find-jobs.js"></script>
+</body>
+
+</html>

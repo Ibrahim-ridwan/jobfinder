@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Applications</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="icon" href="/images/icon.png">
+</head>
+
+<body data-required-role="employer">
+    <nav class="main-navbar">
+        <a href="index.html" class="nav-brand">
+            <img src="/images/logo.png" alt="Mini Job Board">
+        </a>
+
+        <div class="nav-links">
+            <a href="employer-dashboard.html">Dashboard</a>
+            <a href="post-job.html">Post a Job</a>
+            <a href="view-applications.html" class="active">Applications</a>
+            <button id="logout-btn">Logout</button>
+        </div>
+    </nav>
+
+    <main class="view-applications">
+
+        <section class="applications-header">
+            <div>
+                <h1>Job Applications</h1>
+                <p>Review and manage applications submitted for your job vacancies.</p>
+            </div>
+        </section>
+
+        <section class="application-stats">
+
+            <div class="stat-card">
+                <h3>Total Applications</h3>
+                <p id="total-applications">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Pending</h3>
+                <p id="pending-applications">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Shortlisted</h3>
+                <p id="shortlisted-applications">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Rejected</h3>
+                <p id="rejected-applications">0</p>
+            </div>
+
+        </section>
+
+        <section class="applications-content">
+            <div id="job-applications-container">
+                <p>Loading applications...</p>
+            </div>
+        </section>
+
+    </main>
+
+    <script type="module" src="/js/dashboard.js"></script>
+    <script type="module" src="/js/view-applications.js"></script>
+</body>
+
+</html>

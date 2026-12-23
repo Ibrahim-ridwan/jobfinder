@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Applicant Dashboard | Mini Job Board</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="icon" href="/images/icon.png">
+</head>
+
+<body data-required-role="applicant" data-required-status="active">
+
+    <nav class="main-navbar">
+        <a href="index.html" class="nav-brand">
+            <img src="/images/logo.png" alt="">
+        </a>
+
+        <div class="nav-links">
+            <a href="applicant-dashboard.html" class="active">Dashboard</a>
+            <a href="save-job.html">Saved Jobs</a>
+            <a href="my-application.html">My Applications</a>
+            <button id="logout-btn">Logout</button>
+        </div>
+    </nav>
+
+
+    <main class="applicant-dashboard">
+
+        <section class="dashboard-welcome">
+            <h1>Welcome back, <span id="applicant-name"></span>!</h1>
+            <p>Find your next opportunity and keep track of your applications.</p>
+        </section>
+
+        <section class="dashboard-stats">
+
+            <div class="stat-card">
+                <h3>Available Jobs</h3>
+                <p id="available-jobs-count">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>My Applications</h3>
+                <p id="my-applications-count">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Saved Jobs</h3>
+                <p id="saved-jobs-count">0</p>
+            </div>
+
+        </section>
+
+
+        <section class="job-search-section">
+
+            <div class="search-heading">
+                <h2>Find Your Next Job</h2>
+                <p>Search and filter opportunities that match your preferences.</p>
+            </div>
+
+            <div class="search-controls">
+
+                <input type="text" id="job-search" placeholder="Search job title, company or location...">
+
+                <select id="job-type-filter">
+                    <option value="">All Job Types</option>
+                    <option value="Full-time">Full-time</option>
+                    <option value="Part-time">Part-time</option>
+                    <option value="Contract">Contract</option>
+                    <option value="Internship">Internship</option>
+                    <option value="Remote">Remote</option>
+                </select>
+
+                <input type="text" id="location-filter" placeholder="Filter by location...">
+
+                <select id="job-sort">
+                    <option value="newest">Newest First</option>
+                    <option value="oldest">Oldest First</option>
+                </select>
+
+                <button type="button" id="clear-filters">
+                    Clear Filters
+                </button>
+
+            </div>
+
+            <p id="results-count"></p>
+
+        </section>
+
+
+        <section class="latest-jobs-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Latest Job Opportunities</h2>
+                    <p>Explore recently published opportunities.</p>
+                </div>
+            </div>
+
+            <div id="job-listings">
+                <p>Loading jobs...</p>
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <script type="module" src="/js/dashboard.js"></script>
+    <script type="module" src="/js/jobs.js"></script>
+    <script type="module" src="/js/find-jobs.js"></script>
+</body>
+
+</html>

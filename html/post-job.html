@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post a Job</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="icon" href="/images/icon.png">
+</head>
+
+<body data-required-role="employer">
+    <nav class="main-navbar">
+        <a href="index.html" class="nav-brand">
+            <img src="/images/logo.png" alt="Mini Job Board">
+        </a>
+
+        <div class="nav-links">
+            <a href="employer-dashboard.html">Dashboard</a>
+            <a href="post-job.html" class="active">Post a Job</a>
+            <a href="view-applications.html">Applications</a>
+            <button id="logout-btn">Logout</button>
+        </div>
+    </nav>
+
+    <main class="post-job-page">
+
+        <section class="post-job-header">
+            <h1 id="form-heading">Post a Job Vacancy</h1>
+            <p>Fill in the details below to publish a job opportunity.</p>
+        </section>
+
+        <section class="post-job-container">
+
+            <form id="job-form">
+
+                <div class="form-group">
+                    <label for="job-title">Job Title</label>
+                    <input type="text" id="job-title" required placeholder="e.g. Electrical Engineer">
+                </div>
+
+                <div class="form-group">
+                    <label for="company-name">Company Name</label>
+                    <input type="text" id="company-name" required placeholder="Enter company name">
+                </div>
+
+                <div class="form-group">
+                    <label for="company-logo">Company Logo URL (Optional)</label>
+                    <input type="url" id="company-logo" placeholder="Paste company logo image URL">
+                </div>
+
+                <div class="form-group">
+                    <label for="job-location">Job Location</label>
+                    <input type="text" id="job-location" required placeholder="e.g. Lagos, Nigeria">
+                </div>
+
+                <div class="form-group">
+                    <label for="job-type">Job Type</label>
+                    <select id="job-type" required>
+                        <option value="">Select job type</option>
+                        <option value="Full-time">Full-time</option>
+                        <option value="Part-time">Part-time</option>
+                        <option value="Contract">Contract</option>
+                        <option value="Internship">Internship</option>
+                        <option value="Remote">Remote</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="job-description">Job Description</label>
+                    <textarea id="job-description" rows="6" required
+                        placeholder="Describe the responsibilities and requirements..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="salary">Salary (Optional)</label>
+                    <input type="text" id="salary" placeholder="e.g. ₦250,000 monthly">
+                </div>
+
+                <button type="submit" id="submit-job-btn">
+                    Publish Job
+                </button>
+
+                <!-- <button type="button" id="cancel-edit-btn" hidden>Cancel</button> -->
+
+            </form>
+
+            <p id="job-message"></p>
+
+        </section>
+
+    </main>
+
+    <script type="module" src="/js/dashboard.js"></script>
+    <script type="module" src="/js/jobs.js"></script>
+</body>
+
+</html>

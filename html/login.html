@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Mini Job Board</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="icon" href="/images/icon.png">
+</head>
+
+<body>
+
+    
+<main class="auth-page">
+    <div class="auth-container">
+
+        <div class="auth-heading">
+            <h1>Welcome Back</h1>
+            <p>Log in to continue your journey with us.</p>
+        </div>
+
+        <form id="login-form">
+
+            <div class="form-group">
+                <label for="login-email">Email Address</label>
+                <input
+                    type="email"
+                    id="login-email"
+                    placeholder="Enter your email address"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="login-password">Password</label>
+                <input
+                    type="password"
+                    id="login-password"
+                    placeholder="Enter your password"
+                    required
+                >
+            </div>
+
+            <button type="submit" class="auth-submit-btn">
+                Login
+            </button>
+
+        </form>
+
+        <p id="auth-message"></p>
+
+        <p class="auth-switch">
+            Don't have an account?
+            <a href="/html/signup.html">Create Account</a>
+        </p>
+
+        <a href="/html/index.html" class="back-home">
+            ← Back to Home
+        </a>
+
+    </div>
+</main>
+
+    <script type="module" src="/js/auth.js"></script>
+</body>
+
+</html>

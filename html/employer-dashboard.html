@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employer Dashboard | Mini Job Board</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="icon" href="/images/icon.png">
+</head>
+
+<body data-required-role="employer">
+    <nav class="main-navbar">
+        <a href="index.html" class="nav-brand">
+            <img src="/images/logo.png" alt="Mini Job Board">
+        </a>
+
+        <div class="nav-links">
+            <a href="employer-dashboard.html" class="active">Dashboard</a>
+            <a href="post-job.html">Post a Job</a>
+            <a href="view-applications.html">Applications</a>
+            <button id="logout-btn">Logout</button>
+        </div>
+    </nav>
+
+
+    <main class="employer-dashboard">
+
+        <section class="dashboard-welcome">
+
+            <div class="welcome-content">
+                <h1>Welcome back, <span id="employer-name"></span>!</h1>
+                <p>Manage your job listings and keep track of your recruitment activities.</p>
+            </div>
+
+            <span id="employer-verification-status"></span>
+
+        </section>
+
+        <section class="dashboard-stats">
+
+            <div class="stat-card">
+                <h3>Jobs Posted</h3>
+                <p id="jobs-posted-count">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Open Positions</h3>
+                <p id="open-jobs-count">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Applications Received</h3>
+                <p id="applications-received-count">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Pending Reviews</h3>
+                <p id="pending-reviews-count">0</p>
+            </div>
+
+        </section>
+
+        <section class="employer-actions">
+            <a href="post-job.html" class="post-job-btn">
+                + Post a New Job
+            </a>
+        </section>
+
+        <section class="my-jobs">
+
+            <div class="section-heading">
+                <div>
+                    <h2>My Posted Jobs</h2>
+                    <p>Manage and monitor your published vacancies.</p>
+                </div>
+            </div>
+
+            <div id="employer-jobs-container">
+                <p>Loading your jobs...</p>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script type="module" src="/js/dashboard.js"></script>
+    <script type="module" src="/js/jobs.js"></script>
+    <script type="module" src="/js/find-jobs.js"></script>
+</body>
+
+</html>
