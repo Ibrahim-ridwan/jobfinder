@@ -5,21 +5,49 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>View Applications</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="/css/style.css">
     <link rel="icon" href="/images/icon.png">
 </head>
 
 <body data-required-role="employer">
-    <nav class="main-navbar">
-        <a href="../index.html" class="nav-brand">
-            <img src="/images/logo.png" alt="Mini Job Board">
-        </a>
 
-        <div class="nav-links">
-            <a href="employer-dashboard.html">Dashboard</a>
-            <a href="post-job.html">Post a Job</a>
-            <a href="view-applications.html" class="active">Applications</a>
-            <button id="logout-btn">Logout</button>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid d-flex justify-content-between align-items-center">
+
+            <a class="navbar-brand" href="../index.html">
+                <img src="../images/logo-1.png" alt="Mini Job Board" width="150" height="65">
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end align-items-center" id="navbarSupportedContent">
+
+                <ul class="navbar-nav mb-2 mb-lg-0">
+
+                    <li class="nav-item">
+                        <a href="employer-dashboard.html">Dashboard</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a href="post-job.html">Post Job</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a href="view-applications.html" class="active">Applications</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <button id="logout-btn">Logout</button>
+                    </li>
+
+                </ul>
+            </div>
         </div>
     </nav>
 
