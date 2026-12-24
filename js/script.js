@@ -56,8 +56,6 @@ function displayJobs(jobList) {
             ? description.substring(0, 150) + "..."
             : description;
 
-        // console.log(job.companyName, job.companyLogo);
-
         jobsContainer.innerHTML += `
             <div class="job-card">
                 <h3>${job.jobTitle}</h3>
@@ -256,7 +254,7 @@ if (jobsContainer) {
         if (event.target.classList.contains("view-details")) {
             let jobId = event.target.dataset.id;
 
-            window.location.href = `job-details.html?id=${jobId}`;
+            window.location.href = `html/job-details.html?id=${jobId}`;
         }
     });
 }
